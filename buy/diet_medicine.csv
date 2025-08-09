@@ -1,0 +1,401 @@
+Medicine_Name,Diet,Interaction_Result,Suggestion
+Paracetamol,Grapefruit,May increase absorption of the medicine,Take with water only
+Azithromycin,Cheese,Avoid taking together due to interaction,Consume in moderation
+Lisinopril,Coffee,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Metformin,Coffee,No significant interaction,Take with water only
+Atorvastatin,Milk,Safe to consume with medicine,Consult your doctor if symptoms appear
+Omeprazole,Orange Juice,May reduce effectiveness of medicine,Monitor blood levels regularly
+Amoxicillin,Grapefruit,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Amoxicillin,Grapefruit,Avoid taking together due to interaction,Can be taken together safely
+Metformin,Spinach,May increase absorption of the medicine,Can be taken together safely
+Lisinopril,Cheese,Safe to consume with medicine,Can be taken together safely
+Lisinopril,Milk,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Lisinopril,Grapefruit,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Azithromycin,Cheese,Safe to consume with medicine,Monitor blood levels regularly
+Lisinopril,Spinach,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Omeprazole,Orange Juice,May increase absorption of the medicine,Consume in moderation
+Lisinopril,Coffee,May cause side effects like nausea,Monitor blood levels regularly
+Omeprazole,Grapefruit,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Azithromycin,Alcohol,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Metformin,Grapefruit,Safe to consume with medicine,Take with water only
+Ibuprofen,Yogurt,May reduce effectiveness of medicine,Can be taken together safely
+Atorvastatin,Spinach,Safe to consume with medicine,Consume in moderation
+Ibuprofen,Cheese,Safe to consume with medicine,Can be taken together safely
+Paracetamol,Alcohol,May increase absorption of the medicine,Consume in moderation
+Lisinopril,Spinach,Avoid taking together due to interaction,Can be taken together safely
+Paracetamol,Milk,Safe to consume with medicine,Consult your doctor if symptoms appear
+Omeprazole,Grapefruit,May cause side effects like nausea,Monitor blood levels regularly
+Azithromycin,Cheese,May cause side effects like nausea,Monitor blood levels regularly
+Azithromycin,Milk,May increase absorption of the medicine,Take with water only
+Lisinopril,Spinach,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Metformin,Grapefruit,Avoid taking together due to interaction,Can be taken together safely
+Omeprazole,Coffee,Avoid taking together due to interaction,Take with water only
+Ibuprofen,Coffee,Safe to consume with medicine,Consult your doctor if symptoms appear
+Azithromycin,Cheese,Safe to consume with medicine,Take with water only
+Azithromycin,Milk,Avoid taking together due to interaction,Consume in moderation
+Omeprazole,Milk,Avoid taking together due to interaction,Can be taken together safely
+Azithromycin,Grapefruit,May reduce effectiveness of medicine,Can be taken together safely
+Amoxicillin,Alcohol,Safe to consume with medicine,Can be taken together safely
+Omeprazole,Spinach,Avoid taking together due to interaction,Take with water only
+Amoxicillin,Orange Juice,Safe to consume with medicine,Take with water only
+Amoxicillin,Orange Juice,May reduce effectiveness of medicine,Monitor blood levels regularly
+Metformin,Yogurt,May increase absorption of the medicine,Can be taken together safely
+Azithromycin,Yogurt,Avoid taking together due to interaction,Can be taken together safely
+Azithromycin,Alcohol,May reduce effectiveness of medicine,Monitor blood levels regularly
+Paracetamol,Coffee,May increase absorption of the medicine,Consume in moderation
+Omeprazole,Alcohol,May cause side effects like nausea,Take with water only
+Omeprazole,Coffee,May increase absorption of the medicine,Can be taken together safely
+Metformin,Coffee,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Omeprazole,Grapefruit,May increase absorption of the medicine,Monitor blood levels regularly
+Ibuprofen,Grapefruit,Safe to consume with medicine,Consult your doctor if symptoms appear
+Metformin,Grapefruit,May reduce effectiveness of medicine,Monitor blood levels regularly
+Amoxicillin,Grapefruit,May cause side effects like nausea,Monitor blood levels regularly
+Azithromycin,Orange Juice,May reduce effectiveness of medicine,Take with water only
+Atorvastatin,Orange Juice,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Paracetamol,Coffee,May cause side effects like nausea,Can be taken together safely
+Lisinopril,Coffee,Avoid taking together due to interaction,Can be taken together safely
+Azithromycin,Cheese,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Ibuprofen,Spinach,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Metformin,Spinach,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Lisinopril,Spinach,May cause side effects like nausea,Can be taken together safely
+Ibuprofen,Grapefruit,No significant interaction,Can be taken together safely
+Paracetamol,Cheese,Avoid taking together due to interaction,Consume in moderation
+Amoxicillin,Coffee,Avoid taking together due to interaction,Monitor blood levels regularly
+Paracetamol,Alcohol,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Lisinopril,Spinach,Avoid taking together due to interaction,Can be taken together safely
+Ibuprofen,Alcohol,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Amoxicillin,Milk,Safe to consume with medicine,Consume in moderation
+Omeprazole,Alcohol,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Amoxicillin,Grapefruit,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Lisinopril,Orange Juice,May cause side effects like nausea,Take with water only
+Atorvastatin,Coffee,May cause side effects like nausea,Consume in moderation
+Omeprazole,Milk,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Omeprazole,Orange Juice,Safe to consume with medicine,Consult your doctor if symptoms appear
+Atorvastatin,Orange Juice,Safe to consume with medicine,Can be taken together safely
+Ibuprofen,Yogurt,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Atorvastatin,Grapefruit,May cause side effects like nausea,Take with water only
+Paracetamol,Spinach,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Lisinopril,Grapefruit,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Atorvastatin,Orange Juice,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Atorvastatin,Orange Juice,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Azithromycin,Yogurt,May cause side effects like nausea,Monitor blood levels regularly
+Omeprazole,Milk,Safe to consume with medicine,Consume in moderation
+Paracetamol,Alcohol,Avoid taking together due to interaction,Take with water only
+Atorvastatin,Yogurt,No significant interaction,Avoid consuming within 2 hours of medication
+Paracetamol,Spinach,May reduce effectiveness of medicine,Monitor blood levels regularly
+Amoxicillin,Cheese,May cause side effects like nausea,Take with water only
+Azithromycin,Coffee,May increase absorption of the medicine,Consume in moderation
+Omeprazole,Alcohol,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Azithromycin,Yogurt,Avoid taking together due to interaction,Monitor blood levels regularly
+Metformin,Spinach,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Metformin,Yogurt,Avoid taking together due to interaction,Consume in moderation
+Ibuprofen,Orange Juice,May cause side effects like nausea,Consume in moderation
+Amoxicillin,Yogurt,Avoid taking together due to interaction,Can be taken together safely
+Ibuprofen,Coffee,No significant interaction,Take with water only
+Paracetamol,Coffee,No significant interaction,Can be taken together safely
+Metformin,Yogurt,May reduce effectiveness of medicine,Can be taken together safely
+Metformin,Milk,Safe to consume with medicine,Monitor blood levels regularly
+Paracetamol,Yogurt,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Omeprazole,Orange Juice,May reduce effectiveness of medicine,Monitor blood levels regularly
+Azithromycin,Alcohol,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Paracetamol,Milk,Avoid taking together due to interaction,Can be taken together safely
+Omeprazole,Yogurt,May cause side effects like nausea,Consult your doctor if symptoms appear
+Atorvastatin,Cheese,No significant interaction,Consume in moderation
+Omeprazole,Coffee,Avoid taking together due to interaction,Can be taken together safely
+Lisinopril,Alcohol,Avoid taking together due to interaction,Take with water only
+Ibuprofen,Yogurt,May increase absorption of the medicine,Consume in moderation
+Atorvastatin,Cheese,No significant interaction,Can be taken together safely
+Lisinopril,Yogurt,May reduce effectiveness of medicine,Monitor blood levels regularly
+Omeprazole,Grapefruit,May cause side effects like nausea,Take with water only
+Paracetamol,Coffee,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Omeprazole,Alcohol,May cause side effects like nausea,Consult your doctor if symptoms appear
+Paracetamol,Alcohol,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Azithromycin,Milk,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Paracetamol,Yogurt,May cause side effects like nausea,Can be taken together safely
+Azithromycin,Cheese,Safe to consume with medicine,Take with water only
+Metformin,Grapefruit,Safe to consume with medicine,Take with water only
+Ibuprofen,Grapefruit,No significant interaction,Monitor blood levels regularly
+Atorvastatin,Milk,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Metformin,Milk,May cause side effects like nausea,Take with water only
+Paracetamol,Cheese,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Lisinopril,Grapefruit,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Lisinopril,Alcohol,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Omeprazole,Cheese,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Lisinopril,Milk,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Metformin,Yogurt,Safe to consume with medicine,Can be taken together safely
+Metformin,Spinach,May reduce effectiveness of medicine,Monitor blood levels regularly
+Azithromycin,Alcohol,No significant interaction,Consult your doctor if symptoms appear
+Paracetamol,Yogurt,Safe to consume with medicine,Consume in moderation
+Amoxicillin,Spinach,May cause side effects like nausea,Consult your doctor if symptoms appear
+Atorvastatin,Cheese,May cause side effects like nausea,Consume in moderation
+Paracetamol,Spinach,Safe to consume with medicine,Can be taken together safely
+Lisinopril,Spinach,Safe to consume with medicine,Monitor blood levels regularly
+Atorvastatin,Orange Juice,Safe to consume with medicine,Consume in moderation
+Amoxicillin,Orange Juice,No significant interaction,Avoid consuming within 2 hours of medication
+Lisinopril,Spinach,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Paracetamol,Alcohol,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Atorvastatin,Coffee,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Metformin,Orange Juice,No significant interaction,Avoid consuming within 2 hours of medication
+Paracetamol,Yogurt,May cause side effects like nausea,Consult your doctor if symptoms appear
+Omeprazole,Coffee,Avoid taking together due to interaction,Can be taken together safely
+Ibuprofen,Cheese,No significant interaction,Can be taken together safely
+Paracetamol,Grapefruit,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Ibuprofen,Orange Juice,Safe to consume with medicine,Take with water only
+Lisinopril,Milk,May increase absorption of the medicine,Consume in moderation
+Ibuprofen,Orange Juice,May cause side effects like nausea,Monitor blood levels regularly
+Omeprazole,Alcohol,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Paracetamol,Orange Juice,No significant interaction,Consult your doctor if symptoms appear
+Ibuprofen,Grapefruit,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Amoxicillin,Grapefruit,No significant interaction,Can be taken together safely
+Paracetamol,Yogurt,May cause side effects like nausea,Can be taken together safely
+Metformin,Alcohol,May cause side effects like nausea,Take with water only
+Paracetamol,Coffee,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Atorvastatin,Milk,May increase absorption of the medicine,Monitor blood levels regularly
+Amoxicillin,Milk,Avoid taking together due to interaction,Can be taken together safely
+Paracetamol,Alcohol,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Amoxicillin,Yogurt,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Ibuprofen,Alcohol,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Paracetamol,Spinach,No significant interaction,Take with water only
+Lisinopril,Yogurt,May cause side effects like nausea,Consult your doctor if symptoms appear
+Amoxicillin,Orange Juice,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Omeprazole,Grapefruit,No significant interaction,Consult your doctor if symptoms appear
+Paracetamol,Milk,No significant interaction,Consume in moderation
+Azithromycin,Coffee,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Azithromycin,Yogurt,No significant interaction,Consult your doctor if symptoms appear
+Ibuprofen,Yogurt,No significant interaction,Take with water only
+Metformin,Orange Juice,Safe to consume with medicine,Can be taken together safely
+Metformin,Milk,May cause side effects like nausea,Take with water only
+Ibuprofen,Spinach,Safe to consume with medicine,Take with water only
+Ibuprofen,Coffee,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Lisinopril,Cheese,May cause side effects like nausea,Consume in moderation
+Paracetamol,Spinach,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Omeprazole,Cheese,May reduce effectiveness of medicine,Monitor blood levels regularly
+Metformin,Cheese,May increase absorption of the medicine,Consume in moderation
+Ibuprofen,Grapefruit,Avoid taking together due to interaction,Take with water only
+Atorvastatin,Grapefruit,May reduce effectiveness of medicine,Consume in moderation
+Paracetamol,Orange Juice,Avoid taking together due to interaction,Can be taken together safely
+Atorvastatin,Cheese,May cause side effects like nausea,Consult your doctor if symptoms appear
+Omeprazole,Grapefruit,Avoid taking together due to interaction,Consume in moderation
+Azithromycin,Spinach,May reduce effectiveness of medicine,Can be taken together safely
+Paracetamol,Grapefruit,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Ibuprofen,Alcohol,Avoid taking together due to interaction,Consume in moderation
+Metformin,Yogurt,Safe to consume with medicine,Can be taken together safely
+Atorvastatin,Grapefruit,May increase absorption of the medicine,Take with water only
+Lisinopril,Coffee,Safe to consume with medicine,Monitor blood levels regularly
+Lisinopril,Spinach,May cause side effects like nausea,Monitor blood levels regularly
+Ibuprofen,Orange Juice,No significant interaction,Monitor blood levels regularly
+Amoxicillin,Alcohol,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Amoxicillin,Spinach,May cause side effects like nausea,Monitor blood levels regularly
+Amoxicillin,Milk,May cause side effects like nausea,Take with water only
+Omeprazole,Grapefruit,Safe to consume with medicine,Can be taken together safely
+Amoxicillin,Orange Juice,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Atorvastatin,Orange Juice,May increase absorption of the medicine,Can be taken together safely
+Amoxicillin,Alcohol,No significant interaction,Monitor blood levels regularly
+Atorvastatin,Coffee,Avoid taking together due to interaction,Monitor blood levels regularly
+Atorvastatin,Milk,May cause side effects like nausea,Consume in moderation
+Paracetamol,Orange Juice,Avoid taking together due to interaction,Monitor blood levels regularly
+Amoxicillin,Orange Juice,Safe to consume with medicine,Consult your doctor if symptoms appear
+Atorvastatin,Orange Juice,Avoid taking together due to interaction,Can be taken together safely
+Omeprazole,Yogurt,No significant interaction,Consume in moderation
+Amoxicillin,Grapefruit,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Paracetamol,Coffee,Safe to consume with medicine,Can be taken together safely
+Metformin,Cheese,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Lisinopril,Milk,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Metformin,Coffee,May cause side effects like nausea,Take with water only
+Ibuprofen,Yogurt,No significant interaction,Avoid consuming within 2 hours of medication
+Metformin,Orange Juice,No significant interaction,Can be taken together safely
+Ibuprofen,Alcohol,May cause side effects like nausea,Consult your doctor if symptoms appear
+Ibuprofen,Grapefruit,May cause side effects like nausea,Can be taken together safely
+Metformin,Coffee,Safe to consume with medicine,Can be taken together safely
+Paracetamol,Grapefruit,Avoid taking together due to interaction,Take with water only
+Ibuprofen,Spinach,No significant interaction,Consult your doctor if symptoms appear
+Azithromycin,Grapefruit,No significant interaction,Consume in moderation
+Omeprazole,Orange Juice,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Atorvastatin,Milk,No significant interaction,Monitor blood levels regularly
+Ibuprofen,Coffee,May reduce effectiveness of medicine,Take with water only
+Metformin,Yogurt,May increase absorption of the medicine,Monitor blood levels regularly
+Ibuprofen,Coffee,May reduce effectiveness of medicine,Can be taken together safely
+Omeprazole,Cheese,Avoid taking together due to interaction,Consume in moderation
+Amoxicillin,Alcohol,No significant interaction,Avoid consuming within 2 hours of medication
+Paracetamol,Grapefruit,Avoid taking together due to interaction,Take with water only
+Lisinopril,Spinach,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Azithromycin,Orange Juice,No significant interaction,Take with water only
+Ibuprofen,Alcohol,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Ibuprofen,Cheese,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Amoxicillin,Grapefruit,No significant interaction,Take with water only
+Paracetamol,Cheese,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Ibuprofen,Milk,May increase absorption of the medicine,Can be taken together safely
+Atorvastatin,Alcohol,May reduce effectiveness of medicine,Consume in moderation
+Amoxicillin,Cheese,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Omeprazole,Coffee,No significant interaction,Consume in moderation
+Lisinopril,Grapefruit,Safe to consume with medicine,Can be taken together safely
+Paracetamol,Grapefruit,Safe to consume with medicine,Consume in moderation
+Metformin,Coffee,Avoid taking together due to interaction,Consume in moderation
+Omeprazole,Orange Juice,Avoid taking together due to interaction,Consume in moderation
+Azithromycin,Orange Juice,May reduce effectiveness of medicine,Consume in moderation
+Paracetamol,Milk,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Metformin,Coffee,May reduce effectiveness of medicine,Take with water only
+Omeprazole,Orange Juice,May increase absorption of the medicine,Monitor blood levels regularly
+Amoxicillin,Coffee,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Omeprazole,Orange Juice,Safe to consume with medicine,Monitor blood levels regularly
+Omeprazole,Cheese,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Amoxicillin,Cheese,May reduce effectiveness of medicine,Take with water only
+Atorvastatin,Yogurt,May cause side effects like nausea,Consume in moderation
+Atorvastatin,Alcohol,Safe to consume with medicine,Can be taken together safely
+Atorvastatin,Yogurt,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Omeprazole,Alcohol,No significant interaction,Consume in moderation
+Azithromycin,Alcohol,Safe to consume with medicine,Monitor blood levels regularly
+Paracetamol,Cheese,No significant interaction,Avoid consuming within 2 hours of medication
+Ibuprofen,Milk,May increase absorption of the medicine,Take with water only
+Omeprazole,Grapefruit,No significant interaction,Avoid consuming within 2 hours of medication
+Omeprazole,Cheese,No significant interaction,Consume in moderation
+Paracetamol,Spinach,No significant interaction,Consult your doctor if symptoms appear
+Azithromycin,Alcohol,Avoid taking together due to interaction,Take with water only
+Azithromycin,Alcohol,Safe to consume with medicine,Consume in moderation
+Lisinopril,Coffee,Avoid taking together due to interaction,Consume in moderation
+Azithromycin,Milk,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Azithromycin,Yogurt,May cause side effects like nausea,Consult your doctor if symptoms appear
+Metformin,Milk,May reduce effectiveness of medicine,Monitor blood levels regularly
+Lisinopril,Milk,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Metformin,Cheese,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Paracetamol,Coffee,Safe to consume with medicine,Consume in moderation
+Omeprazole,Orange Juice,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Omeprazole,Milk,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Lisinopril,Yogurt,May increase absorption of the medicine,Monitor blood levels regularly
+Lisinopril,Alcohol,Avoid taking together due to interaction,Take with water only
+Omeprazole,Milk,May cause side effects like nausea,Consume in moderation
+Ibuprofen,Coffee,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Omeprazole,Cheese,Safe to consume with medicine,Take with water only
+Atorvastatin,Milk,May increase absorption of the medicine,Can be taken together safely
+Omeprazole,Yogurt,May reduce effectiveness of medicine,Monitor blood levels regularly
+Azithromycin,Cheese,May cause side effects like nausea,Consume in moderation
+Metformin,Orange Juice,No significant interaction,Take with water only
+Atorvastatin,Milk,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Lisinopril,Spinach,May increase absorption of the medicine,Consume in moderation
+Omeprazole,Orange Juice,May reduce effectiveness of medicine,Consume in moderation
+Metformin,Orange Juice,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Azithromycin,Yogurt,May increase absorption of the medicine,Monitor blood levels regularly
+Amoxicillin,Coffee,No significant interaction,Consume in moderation
+Paracetamol,Grapefruit,May reduce effectiveness of medicine,Can be taken together safely
+Azithromycin,Grapefruit,May cause side effects like nausea,Consume in moderation
+Atorvastatin,Coffee,May cause side effects like nausea,Monitor blood levels regularly
+Azithromycin,Orange Juice,No significant interaction,Monitor blood levels regularly
+Paracetamol,Coffee,Safe to consume with medicine,Monitor blood levels regularly
+Metformin,Orange Juice,Safe to consume with medicine,Consult your doctor if symptoms appear
+Metformin,Grapefruit,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Ibuprofen,Cheese,No significant interaction,Avoid consuming within 2 hours of medication
+Metformin,Orange Juice,May reduce effectiveness of medicine,Can be taken together safely
+Ibuprofen,Yogurt,No significant interaction,Avoid consuming within 2 hours of medication
+Ibuprofen,Grapefruit,May cause side effects like nausea,Consume in moderation
+Atorvastatin,Cheese,May increase absorption of the medicine,Consume in moderation
+Lisinopril,Spinach,Avoid taking together due to interaction,Consume in moderation
+Lisinopril,Milk,May cause side effects like nausea,Monitor blood levels regularly
+Ibuprofen,Milk,Avoid taking together due to interaction,Consume in moderation
+Ibuprofen,Coffee,May reduce effectiveness of medicine,Can be taken together safely
+Atorvastatin,Milk,Safe to consume with medicine,Take with water only
+Azithromycin,Alcohol,May cause side effects like nausea,Take with water only
+Azithromycin,Milk,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Atorvastatin,Cheese,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Ibuprofen,Orange Juice,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Ibuprofen,Coffee,May increase absorption of the medicine,Take with water only
+Paracetamol,Spinach,May reduce effectiveness of medicine,Monitor blood levels regularly
+Azithromycin,Yogurt,Safe to consume with medicine,Take with water only
+Atorvastatin,Milk,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Amoxicillin,Alcohol,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Atorvastatin,Coffee,May reduce effectiveness of medicine,Can be taken together safely
+Omeprazole,Spinach,Safe to consume with medicine,Can be taken together safely
+Amoxicillin,Alcohol,May reduce effectiveness of medicine,Consume in moderation
+Lisinopril,Coffee,May reduce effectiveness of medicine,Take with water only
+Omeprazole,Milk,May reduce effectiveness of medicine,Monitor blood levels regularly
+Lisinopril,Milk,May cause side effects like nausea,Monitor blood levels regularly
+Azithromycin,Orange Juice,May cause side effects like nausea,Monitor blood levels regularly
+Amoxicillin,Spinach,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Atorvastatin,Orange Juice,May cause side effects like nausea,Consult your doctor if symptoms appear
+Amoxicillin,Cheese,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Ibuprofen,Alcohol,May cause side effects like nausea,Can be taken together safely
+Ibuprofen,Cheese,Avoid taking together due to interaction,Consume in moderation
+Lisinopril,Alcohol,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Ibuprofen,Grapefruit,Avoid taking together due to interaction,Take with water only
+Ibuprofen,Grapefruit,No significant interaction,Monitor blood levels regularly
+Paracetamol,Yogurt,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Azithromycin,Yogurt,May cause side effects like nausea,Take with water only
+Ibuprofen,Coffee,May reduce effectiveness of medicine,Consume in moderation
+Omeprazole,Grapefruit,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Metformin,Milk,No significant interaction,Consume in moderation
+Atorvastatin,Grapefruit,Avoid taking together due to interaction,Can be taken together safely
+Atorvastatin,Milk,Avoid taking together due to interaction,Consume in moderation
+Metformin,Alcohol,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Amoxicillin,Coffee,No significant interaction,Consult your doctor if symptoms appear
+Amoxicillin,Orange Juice,May reduce effectiveness of medicine,Monitor blood levels regularly
+Atorvastatin,Alcohol,May cause side effects like nausea,Can be taken together safely
+Paracetamol,Yogurt,Avoid taking together due to interaction,Consume in moderation
+Atorvastatin,Milk,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Amoxicillin,Milk,May cause side effects like nausea,Consume in moderation
+Omeprazole,Cheese,No significant interaction,Consult your doctor if symptoms appear
+Lisinopril,Grapefruit,Safe to consume with medicine,Consult your doctor if symptoms appear
+Omeprazole,Alcohol,May increase absorption of the medicine,Monitor blood levels regularly
+Omeprazole,Yogurt,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Atorvastatin,Alcohol,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Atorvastatin,Alcohol,Safe to consume with medicine,Consume in moderation
+Azithromycin,Yogurt,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Amoxicillin,Cheese,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Lisinopril,Milk,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Atorvastatin,Orange Juice,Safe to consume with medicine,Consume in moderation
+Omeprazole,Coffee,May increase absorption of the medicine,Take with water only
+Omeprazole,Grapefruit,Safe to consume with medicine,Consume in moderation
+Amoxicillin,Coffee,May increase absorption of the medicine,Consume in moderation
+Paracetamol,Milk,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Paracetamol,Milk,May reduce effectiveness of medicine,Can be taken together safely
+Azithromycin,Spinach,No significant interaction,Avoid consuming within 2 hours of medication
+Azithromycin,Grapefruit,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Azithromycin,Alcohol,May cause side effects like nausea,Can be taken together safely
+Atorvastatin,Coffee,May cause side effects like nausea,Avoid consuming within 2 hours of medication
+Ibuprofen,Spinach,Safe to consume with medicine,Take with water only
+Lisinopril,Spinach,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Lisinopril,Yogurt,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Lisinopril,Cheese,May cause side effects like nausea,Can be taken together safely
+Metformin,Coffee,May reduce effectiveness of medicine,Can be taken together safely
+Amoxicillin,Coffee,Avoid taking together due to interaction,Can be taken together safely
+Azithromycin,Cheese,May cause side effects like nausea,Consume in moderation
+Metformin,Grapefruit,May cause side effects like nausea,Consume in moderation
+Atorvastatin,Spinach,May reduce effectiveness of medicine,Consume in moderation
+Metformin,Grapefruit,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Amoxicillin,Grapefruit,May reduce effectiveness of medicine,Avoid consuming within 2 hours of medication
+Amoxicillin,Spinach,May cause side effects like nausea,Monitor blood levels regularly
+Paracetamol,Milk,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Atorvastatin,Milk,May reduce effectiveness of medicine,Consume in moderation
+Omeprazole,Spinach,May cause side effects like nausea,Can be taken together safely
+Atorvastatin,Cheese,Avoid taking together due to interaction,Consume in moderation
+Amoxicillin,Alcohol,May cause side effects like nausea,Monitor blood levels regularly
+Ibuprofen,Cheese,May cause side effects like nausea,Consult your doctor if symptoms appear
+Azithromycin,Spinach,Safe to consume with medicine,Avoid consuming within 2 hours of medication
+Ibuprofen,Coffee,May reduce effectiveness of medicine,Monitor blood levels regularly
+Ibuprofen,Cheese,No significant interaction,Consult your doctor if symptoms appear
+Amoxicillin,Coffee,May increase absorption of the medicine,Monitor blood levels regularly
+Azithromycin,Orange Juice,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Omeprazole,Grapefruit,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Atorvastatin,Milk,May cause side effects like nausea,Monitor blood levels regularly
+Lisinopril,Grapefruit,No significant interaction,Take with water only
+Metformin,Spinach,Avoid taking together due to interaction,Consult your doctor if symptoms appear
+Atorvastatin,Yogurt,May increase absorption of the medicine,Consume in moderation
+Paracetamol,Milk,No significant interaction,Avoid consuming within 2 hours of medication
+Ibuprofen,Alcohol,May cause side effects like nausea,Can be taken together safely
+Metformin,Milk,Avoid taking together due to interaction,Consume in moderation
+Paracetamol,Milk,May increase absorption of the medicine,Consult your doctor if symptoms appear
+Ibuprofen,Milk,No significant interaction,Avoid consuming within 2 hours of medication
+Paracetamol,Coffee,Avoid taking together due to interaction,Avoid consuming within 2 hours of medication
+Atorvastatin,Cheese,May increase absorption of the medicine,Consume in moderation
+Omeprazole,Yogurt,Safe to consume with medicine,Consume in moderation
+Omeprazole,Coffee,No significant interaction,Consult your doctor if symptoms appear
+Lisinopril,Yogurt,May reduce effectiveness of medicine,Consult your doctor if symptoms appear
+Azithromycin,Orange Juice,May reduce effectiveness of medicine,Monitor blood levels regularly
+Ibuprofen,Cheese,May reduce effectiveness of medicine,Monitor blood levels regularly
+Omeprazole,Cheese,May increase absorption of the medicine,Avoid consuming within 2 hours of medication
+Azithromycin,Alcohol,No significant interaction,Avoid consuming within 2 hours of medication
+Omeprazole,Coffee,May increase absorption of the medicine,Consume in moderation
+Ibuprofen,Milk,Avoid taking together due to interaction,Take with water only
+Lisinopril,Milk,No significant interaction,Take with water only
+Atorvastatin,Orange Juice,Safe to consume with medicine,Monitor blood levels regularly
+Omeprazole,Milk,No significant interaction,Take with water only
+Omeprazole,Cheese,No significant interaction,Consume in moderation
+Omeprazole,Orange Juice,Avoid taking together due to interaction,Take with water only

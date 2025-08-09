@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Baby Care Products</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #fff; }
+    .top-menu {
+      background: #00796b;
+      padding: 0.5rem 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .top-menu a {
+      color: #fff;
+      font-weight: 500;
+      margin: 0 18px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.2s;
+    }
+    .top-menu a:hover {
+      color: #ffd700;
+    }
+    .product-img {
+      height: 140px;
+      object-fit: contain;
+      margin-bottom: 10px;
+      margin-top: 10px;
+    }
+    .product-title {
+      font-size: 1rem;
+      font-weight: 500;
+      min-height: 48px;
+      margin-bottom: 0.5rem;
+    }
+    .product-price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .add-btn {
+      background: #00796b;
+      color: #fff;
+      font-weight: 500;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      width: 100%;
+      margin-bottom: 10px;
+      transition: background 0.2s;
+    }
+    .add-btn:hover {
+      background: #005f4b;
+    }
+    .product-card {
+      border: none;
+      box-shadow: none;
+      text-align: center;
+      background: transparent;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Menu -->
+  <div class="top-menu">
+    <a href="{{ url_for('baby_care') }}">Baby Care</a>
+    <a href="#">Nutritional Drinks & Supplements</a>
+    <a href="#">Women Care</a>
+    <a href="#">Personal Care</a>
+    <a href="#">Ayurveda</a>
+    <a href="#">Health Devices</a>
+    <a href="#">Home Essentials</a>
+  </div>
+
+      <!-- Products Grid -->
+  
+    <div class="row justify-content-center">
+      <!-- Product 1 -->
+      <div class="col-6 col-sm-4 col-md-2 mb-4">
+        <div class="card product-card">
+          <img src="/static/images/pro1.jpg" alt="i-Pill" class="product-img mx-auto d-block">
+          <div class="card-body p-0">
+            <div class="product-title">i-Pill Emergency<br>Contraceptive Pill, 1 Tablet</div>
+            <div class="product-price">&#8377;67.50</div>
+            <button class="btn add-btn" onclick="addToCart('i-Pill Emergency Contraceptive Pill, 1 Tablet', 67.50)">Add</button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="col-6 col-sm-4 col-md-2 mb-4">
+        <div class="card product-card">
+          <img src="/static/images/pro2.jpg" alt="Sebamed Baby Rash Cream" class="product-img mx-auto d-block">
+          <div class="card-body p-0">
+            <div class="product-title">Sebamed Baby Rash Cream, 100 ml</div>
+            <div class="product-price">&#8377;540</div>
+            <button class="btn add-btn" onclick="addToCart('Sebamed Baby Rash Cream, 100 ml', 540)">Add</button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="col-6 col-sm-4 col-md-2 mb-4">
+        <div class="card product-card">
+          <img src="/static/images/pro3.jpg" alt="Chicco Baby Moments Gentle Body Wash" class="product-img mx-auto d-block">
+          <div class="card-body p-0">
+            <div class="product-title">Chicco Baby Moments<br>Gentle Body Wash</div>
+            <div class="product-price">&#8377;248.30</div>
+            <button class="btn add-btn" onclick="addToCart('Chicco Baby Moments Gentle Body Wash', 248.30)">Add</button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 4 -->
+      <div class="col-6 col-sm-4 col-md-2 mb-4">
+        <div class="card product-card">
+          <img src="/static/images/pro4.jpg" alt="Nestle Nan Pro Infant Formula Stage 1" class="product-img mx-auto d-block">
+          <div class="card-body p-0">
+            <div class="product-title">Nestle Nan Pro Infant<br>Formula Stage 1</div>
+            <div class="product-price">&#8377;835</div>
+            <button class="btn add-btn" onclick="addToCart('Nestle Nan Pro Infant Formula Stage 1', 835)">Add</button>
+          </div>
+        </div>
+      </div>
+      <!-- Product 5 -->
+      <div class="col-6 col-sm-4 col-md-2 mb-4">
+        <div class="card product-card">
+          <img src="/static/images/pro5.jpg" alt="Himalaya Gentle Baby Wipes" class="product-img mx-auto d-block">
+          <div class="card-body p-0">
+            <div class="product-title">Himalaya Gentle Baby Wipes, 144 Count</div>
+            <div class="product-price">&#8377;350</div>
+            <button class="btn add-btn" onclick="addToCart('Himalaya Gentle Baby Wipes, 144 Count', 350)">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+function addToCart(name, price) {
+  fetch('/add_to_cart', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name: name, price: price })
+  })
+  .then(response => response.json())
+  .then(data => {
+    alert(data.message);
+    window.location.href = "/cart"; // Redirect to cart page after adding
+  });
+}
+</script>
+</body>
+</html>

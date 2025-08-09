@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find A Doctor</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f1f8fa; font-family: 'Segoe UI', sans-serif; }
+    .hero { background-color: #e8f3f7; padding: 2rem 1rem; text-align: center; }
+    .search-bar .form-control { border-radius: 50px 0 0 50px; }
+    .search-bar .btn { border-radius: 0 50px 50px 0; }
+    .filters { background: #fff; border-radius: .5rem; padding: 1rem; }
+    .card-doctor { border: none; border-radius: .75rem; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+    .card-doctor img { border-radius: .75rem 0 0 .75rem; object-fit: cover; width:120px; height:120px; }
+    .card-doctor .card-body { position: relative; }
+    .availability { font-weight: 500; }
+    .btn-book { position: absolute; bottom: 1rem; right: 1rem; }
+  </style>
+</head>
+<body>
+  <!-- Header/Nav -->
+  <nav class="navbar navbar-expand-lg" style="background-color:#00796b;">
+    <div class="container">
+  <a class="navbar-brand text-white" href="{{ url_for('index') }}">MediCare+ </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div id="nav" class="collapse navbar-collapse">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+        <a class="nav-link text-white" href="{{ url_for('index') }}">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="{{ url_for('products') }}">Buy Medicines</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="{{ url_for('diagnosis') }}">AI Diagnosis</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="{{ url_for('find_doctor_page') }}">Appointments</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="{{ url_for('checker') }}">Diet & Drug Checker</a>
+      </li>
+      <li class="nav-item">
+        <a class="btn btn-outline-light ms-3" href="{{ url_for('login') }}">Login</a>
+      </li>
+    </ul>
+  </div>
+</div>
+  </nav>
+
+  <!-- Hero/Search -->
+  <header class="hero">
+    <div class="container">
+      <h1 class="display-6">Find A Doctor</h1>
+      <p class="lead">Connect with Trusted Healthcare Experts for Personalized Care</p>
+      <form class="search-bar row g-0 justify-content-center mt-4">
+        <div class="col-md-6">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Search speciality or name…">
+            <button class="btn btn-info"><i class="bi bi-search"></i> Search</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <section class="container my-5">
+    <div class="row">
+      <!-- Filters -->
+      <aside class="col-lg-3 mb-4">
+        <div class="filters">
+          <h5>Filters</h5><hr>
+          <h6>Specialities</h6>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="specialty" id="spec1">
+            <label class="form-check-label" for="spec1">Infectious Diseases</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="specialty" id="spec2">
+            <label class="form-check-label" for="spec2">General Surgery</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="specialty" id="spec3">
+            <label class="form-check-label" for="spec3">Allergic Medicine</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" name="specialty" id="spec4">
+            <label class="form-check-label" for="spec4">Anaesthesiology</label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Doctor Cards -->
+      <div class="col-lg-9">
+        <div class="row g-4">
+          <!-- Existing Doctor Cards -->
+        
+        <!-- Card 1 -->
+<!-- Card 1 -->
+<div class="col-md-12 mb-4 doctor-card" data-specialty="Infectious Diseases">
+  <div class="card card-doctor flex-row">
+    <img src="/static/images/doctor1.jpg" alt="Dr. P Vishnu Rao">
+    <div class="card-body">
+      <h5 class="card-title">Dr. P Vishnu Rao</h5>
+      <p class="text-muted mb-1">7+ Years Experience</p>
+      <p class="mb-1">MBBS, MD, FNB (Infectious Diseases)</p>
+      <p class="availability">🕒 9:00-7:00 | Mon - Sat</p>
+      <a href="#" class="btn btn-warning btn-book text-dark"
+         data-bs-toggle="modal" data-bs-target="#appointmentModal"
+         data-doctor='{
+           "name": "Dr. P Vishnu Rao",
+           "spec": "MBBS, MD, FNB (Infectious Diseases)",
+           "time": "🕒 9:00-7:00 | Mon - Sat",
+           "image": "/static/images/doctor1.jpg"
+         }'>
+         Book Appointment →
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="col-md-12 mb-4 doctor-card" data-specialty="General Surgery">
+  <div class="card card-doctor flex-row">
+    <img src="/static/images/doctor2.jpg" alt="Dr. Anjali Mehta">
+    <div class="card-body">
+      <h5 class="card-title">Dr. Anjali Mehta</h5>
+      <p class="text-muted mb-1">10+ Years Experience</p>
+      <p class="mb-1">MBBS, MS (General Surgery)</p>
+      <p class="availability">🕒 09:00-5:00 | Tue - Sun</p>
+      <a href="#" class="btn btn-warning btn-book text-dark"
+         data-bs-toggle="modal" data-bs-target="#appointmentModal"
+         data-doctor='{
+           "name": "Dr. Anjali Mehta",
+           "spec": "MBBS, MS (General Surgery)",
+           "time": "🕒 09:00-5:00 | Tue - Sun",
+           "image": "/static/images/doctor2.jpg"
+         }'>
+         Book Appointment →
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="col-md-12 mb-4 doctor-card" data-specialty="Cardiology">
+  <div class="card card-doctor flex-row">
+    <img src="/static/images/doctor3.jpeg" alt="Dr. Ravi Kumar">
+    <div class="card-body">
+      <h5 class="card-title">Dr. Ravi Kumar</h5>
+      <p class="text-muted mb-1">12+ Years Experience</p>
+      <p class="mb-1">MBBS, MD (Cardiology)</p>
+      <p class="availability">🕒 10:00-6:00 | Mon - Fri</p>
+      <a href="#" class="btn btn-warning btn-book text-dark"
+         data-bs-toggle="modal" data-bs-target="#appointmentModal"
+         data-doctor='{
+           "name": "Dr. Ravi Kumar",
+           "spec": "MBBS, MD (Cardiology)",
+           "time": "🕒 10:00-6:00 | Mon - Fri",
+           "image": "/static/images/doctor3.jpeg"
+         }'>
+         Book Appointment →
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Card 4 -->
+<div class="col-md-12 mb-4 doctor-card" data-specialty="Gynecology">
+  <div class="card card-doctor flex-row">
+    <img src="/static/images/doctor4.jpeg" alt="Dr. Priya Sharma">
+    <div class="card-body">
+      <h5 class="card-title">Dr. Priya Sharma</h5>
+      <p class="text-muted mb-1">8+ Years Experience</p>
+      <p class="mb-1">MBBS, DGO (Gynecology)</p>
+      <p class="availability">🕒 11:00-4:00 | Wed - Sun</p>
+      <a href="#" class="btn btn-warning btn-book text-dark"
+         data-bs-toggle="modal" data-bs-target="#appointmentModal"
+         data-doctor='{
+           "name": "Dr. Priya Sharma",
+           "spec": "MBBS, DGO (Gynecology)",
+           "time": "🕒 11:00-4:00 | Wed - Sun",
+           "image": "/static/images/doctor4.jpeg"
+         }'>
+         Book Appointment →
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Card 5 -->
+<div class="col-md-12 mb-4 doctor-card" data-specialty="Orthopedics">
+  <div class="card card-doctor flex-row">
+    <img src="/static/images/doctor5.jpeg" alt="Dr. Arjun Patel">
+    <div class="card-body">
+      <h5 class="card-title">Dr. Arjun Patel</h5>
+      <p class="text-muted mb-1">15+ Years Experience</p>
+      <p class="mb-1">MBBS, MS (Orthopedics)</p>
+      <p class="availability">🕒 09:00-12:00 | Mon - Sat</p>
+      <a href="#" class="btn btn-warning btn-book text-dark"
+         data-bs-toggle="modal" data-bs-target="#appointmentModal"
+         data-doctor='{
+           "name": "Dr. Arjun Patel",
+           "spec": "MBBS, MS (Orthopedics)",
+           "time": "🕒 09:00-12:00 | Mon - Sat",
+           "image": "/static/images/doctor5.jpeg"
+         }'>
+         Book Appointment →
+      </a>
+    </div>
+  </div>
+</div>
+</div>
+  
+</div>
+        </div>
+      </div>
+    </div>
+    
+  </section>
+  <!-- Appointment Modal -->
+  <div class="modal fade" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header bg-info text-white">
+          <h5 class="modal-title" id="appointmentModalLabel">Book Appointment</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="text-center">
+            <img id="modalDoctorImage" src="" class="rounded-circle mb-3" style="width: 100px; height: 100px;" alt="Doctor">
+            <h5 id="modalDoctorName"></h5>
+            <p id="modalDoctorSpec" class="text-muted"></p>
+            <p id="modalDoctorTime"></p>
+          </div>
+          <form id="appointmentForm">
+            <div class="mb-3">
+              <label for="patientName" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="patientName" required>
+            </div>
+            <div class="mb-3">
+              <label for="patientEmail" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="patientEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="appointmentDate" class="form-label">Preferred Date</label>
+              <input type="date" class="form-control" id="appointmentDate" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Book appointment</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Bootstrap JS + Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script src="/static/script.js"></script>
+</body>
+</html>
